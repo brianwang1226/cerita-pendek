@@ -11,7 +11,8 @@ import { writeFileSync, mkdirSync } from "node:fs";
 //      it in the lap of her grandmother, whose eyes have long been dark.
 //      The light spills over the whole room — and Grandmother smiles,
 //      because for the first time in ten years she can feel the warmth
-//      of her own wedding day. The ending lands on feeling, not sight.
+//      of her own wedding day. The ending lands on feeling, not sight:
+//      the story is about warmth returning, not about seeing again.
 // The entry is 557 characters (55.7% of the 1000-character gate) and is
 // written verbatim below; the string literal is the submission itself,
 // so it must not be edited.
